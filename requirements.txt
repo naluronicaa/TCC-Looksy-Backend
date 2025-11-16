@@ -1,0 +1,12 @@
+Flask==3.1.1
+Flask-SQLAlchemy==3.1.1
+PyJWT==2.8.0
+openai
+requests
+geocoder
+psycopg2-binary
+bcrypt
+werkzeug
+gunicorn
+python-dotenv
+flask-cors
